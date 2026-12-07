@@ -591,6 +591,8 @@ bool P::addParameters() {
 
    //GG 24.09.26
    RP::add<Real>("shell.shellRadius", "Outer radius of resistive region. Default is 1R_M [m].", P::shellRadius, 2.4397e6);
+   RP::add<string>("shell.shellProfile", "Resistivity shape in crust region. Default is null.", P::shellProfile, "");
+
    return true;
 }
 
